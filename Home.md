@@ -2,7 +2,8 @@
 
 ### Step by Step screen shot of NodeJS with Express and MongoDB on Heroku
 
-
+- [App Runnning](https://github.com/singhpayalcsu/NodeJs-Heroku-MongoDBAtlas/wiki#mongodb-atlas-query-results-with-nodejs-with-express-application-deployed-on-heroku)
+- [DataBase Console](https://github.com/singhpayalcsu/NodeJs-Heroku-MongoDBAtlas/wiki#mongodb-atlas-database)
 
 ### Heroku Images
 ![Screen Shot Example](https://github.com/singhpayalcsu/NodeJs-Heroku-MongoDBAtlas/blob/main/screenshots/heroku.png)
